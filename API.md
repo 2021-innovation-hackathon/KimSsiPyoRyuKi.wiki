@@ -174,9 +174,25 @@
 ### 📌 위시 리스트에 하켓 추가 : POST "/likeHeart/add"
 ***
 #### [params : JSON]
->- @NotBlank String token;
+> - @NotBlank String token;
 > - @NotBlank Long hocketId;
 
 #### [return : ResponseEntity]
 > - 토큰이 올바르지 않거나 계정 없음 : BadRequest()
 > - 성공 : ok() 
+
+
+### 📌 카테고리 하켓 리스트 : GET "/hocket/category"
+***
+#### [params : String]
+> - String category;
+
+#### [return : List<Dto>]
+- Dto
+```java
+    private String title;
+
+    private String thumbnailImage;
+
+    private int numberOfHearts;
+``` 
