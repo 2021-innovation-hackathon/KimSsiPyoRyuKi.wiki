@@ -24,13 +24,22 @@
 > - String token;
 > - 이메일 동의, 이름 동의, 연령대 동의
 
-#### [return : String] 
+#### [return : ResponseDto] 
 > - 성공 : ok()
 
-> - 존재하는 이메일 : exists.email 
-> - 연령대 동의가 안됨 : disagree.ageRange
-> - 닉네임 동의가 안됨 : disagree.nickname
-> - 이메일 동의가 안됨 : disagree.email
+> - 존재하는 이메일 : BadRequest  
+> - 연령대 동의가 안됨 : BadRequest
+> - 닉네임 동의가 안됨 : BadRequest
+> - 이메일 동의가 안됨 : BadRequest
+
+# 📌 가입 여부 확인
+***
+#### [params : String]
+> - String token;
+
+#### [return : ResponseDto]
+> - 가입 : ok
+> - 미가입 : NodFound
  
 
 ### 📌  계정 정보 받기 : GET "/account/info/{token}"  
