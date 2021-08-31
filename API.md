@@ -58,7 +58,7 @@
     private Integer age;
     private String profileImage;
 ``` 
-- token에 해당하는 계정 없음 : null
+- token에 해당하는 계정 없음 : NotFound
 
 ### 📌 Hocket 추가하기 : POST "/hacket/create"
 ***
